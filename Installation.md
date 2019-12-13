@@ -10,10 +10,10 @@ You can now unzip the content being sure that all the required files will be the
 
 3. Open the CSP-Analyzer VS2017 solution in Visual Studio (it was built using VS2017 but VS2019 should work as fine) and build the solution. Depending on your building settings, the software will be located in the `bin` folder. 
 
-4. Run the CSP-Analyzer.exe
+4. Run the `CSP-Analyzer.exe`
 
 The end, you're good to go!
 
 If, for any reason, the solution won't compile or some files will be missing, please notify us and we'll send you a pre-built working version of the software.
 
-IMPORTANT: the software was tested on Windows 10 ONLY. It may work on Windows 7 and 8, but we don't guarantee anything.
+IMPORTANT: the software was tested on **Windows 10 ONLY**. It may work on Windows 7 and 8, but we don't guarantee anything.
