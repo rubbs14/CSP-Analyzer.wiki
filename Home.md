@@ -1,3 +1,5 @@
+![](https://user-images.githubusercontent.com/20106786/70802103-d8fb0300-1db0-11ea-907c-66137efdd036.png)
+
 Welcome to the CSP-Analyzer wiki!
 
 The CSP-Analyzer is a small software package with frontend designed in C# and a powerful backend that uses Python Miniconda environment to use a machine-learning discriminator in order to fastly and efficiently identify the most interesting experiments in 2-D NMR fragment screening analysis campaigns.
