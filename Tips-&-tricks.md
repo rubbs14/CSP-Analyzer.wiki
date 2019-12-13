@@ -32,6 +32,7 @@ In order to load properly the dataset for your protein of interest, you should k
 * `C:\your\custom\path\<PROTEIN_NAME>\<EXP#>\pdata\1`
 
 to load all the selected experiments at once, just select the folder at the `<PROTEIN_NAME>` level and then click `Ok`.
+
 ![](https://user-images.githubusercontent.com/20106786/70804623-3bef9880-1db7-11ea-9d46-2d59278c2b7f.png)
 
 ## PeakListExtractor.exe
