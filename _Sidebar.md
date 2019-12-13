@@ -1,3 +1,6 @@
-test 1
+[Home](https://github.com/rubbs14/CSP-Analyzer/wiki)
 
-test 2
+[Installation](https://github.com/rubbs14/CSP-Analyzer/wiki/Installation)
+
+[Tips & Tricks](https://github.com/rubbs14/CSP-Analyzer/wiki/Tips-&-tricks)
+
