@@ -1,3 +1,5 @@
+MADE IN EU
+
 This work was made possible by the European Union’s Framework Programme for Research and Innovation Horizon 2020 (2014-2020) under the Marie Skłodowska-Curie Grant Agreement No. 675555, Accelerated Early staGe drug dIScovery (AEGIS).
 www.aegis-itn.eu
 
