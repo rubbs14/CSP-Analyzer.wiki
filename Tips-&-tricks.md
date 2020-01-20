@@ -22,7 +22,7 @@ Where:
 
 Unfortunately, to find the optimal settings, sometimes the user has to run several times the same command before the optimum trade-off between the number of peaks correctly picked and those belonging to the background noise is reached. Using this feature, you will save time in generating the right line of code without messing with the syntax!
 
-As a rule of thumb, the peaks number should be no higher than **150** peaks. This is due to the SMOTE-ENN behavior and this approach is reliable when the number of peaks is not too high. If your protein has more than 150 peaks, then try to set the MI contour parameter level as such as to include only the highest intensity peaks.
+As a rule of thumb, the peaks number should be no higher than **150** peaks. This is due to SMOTE-ENN behavior, and this approach is only reliable when the number of peaks is not too high and when the peaks don't tend to cluster very close to each other. If your protein has more than 150 peaks, then try to set the MI contour parameter level as such as to include only the highest intensity peaks.
 This is, of course, a workaround, and increases the risk of getting more False Negatives (i.e. the experiments flagged as `active` while they are not) but it should work.
 
 ## Loading the full experiment data set
