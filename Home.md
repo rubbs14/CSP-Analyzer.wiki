@@ -10,7 +10,7 @@ The analysis is conducted using a combined SMOTE-ENN discrimination.
 
 The XML files are parsed using [Newtonsoft JSON serializer](https://www.newtonsoft.com/json/help/html/SerializingJSON.htm) libraries and displayed using the powerful Beto Rodriguez' [LiveCharts](https://lvcharts.net/).
 
-It export features such as export to PDF or to Excel and some useful hints on how to run peak picking.
+This version is distributed with features like export to PDF or to Excel and some useful hints on how to run peak picking.
 
 For more technical details please refer to:
 <PAPER> _(coming soon)_
