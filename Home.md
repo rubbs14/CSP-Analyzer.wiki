@@ -18,7 +18,9 @@ https://www.sciencedirect.com/science/article/pii/S2001037020300246?via%3Dihub
 The software is available for free for both commercial and academic purposes under the GPL License v3.0.
 
 If you find CSP-Analyzer useful in your research, please cite:
-Fino, R., Byrne, R., Softley, C. A., Sattler, M., Schneider, G., & Popowicz, G. M. (2020). Introducing the CSP Analyzer: a Novel Machine Learning-based Application for Automated Analysis of two-dimensional NMR spectra in NMR Fragment-based Screening. Computational and Structural Biotechnology Journal.
+
+_> Fino, R., Byrne, R., Softley, C. A., Sattler, M., Schneider, G., & Popowicz, G. M. (2020). Introducing the CSP Analyzer: a Novel Machine Learning-based Application for Automated Analysis of two-dimensional NMR spectra in NMR Fragment-based Screening. Computational and Structural Biotechnology Journal._
+
 https://doi.org/10.1016/j.csbj.2020.02.015
 
 Thank you!
